@@ -1,17 +1,61 @@
 <?xml version="1.0" encoding="utf-8"?> 
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en-us">
-    <generator uri="https://gohugo.io/" version="0.71.1">Hugo</generator><title type="html"><![CDATA[当时年少春衫薄]]></title>
+    <generator uri="https://gohugo.io/" version="0.99.1">Hugo</generator><title type="html"><![CDATA[当时年少春衫薄]]></title>
     
     
     
             <link href="https://writing.theconfused.me/" rel="alternate" type="text/html" title="HTML" />
             <link href="https://writing.theconfused.me/atom.xml" rel="self" type="application/atom+xml" title="Atom" />
-    <updated>2025-08-02T04:57:58+08:00</updated>
+    <updated>2026-12-06T10:28:45+00:00</updated>
     
     
     
     
         <id>https://writing.theconfused.me/</id>
+    
+        
+        <entry>
+            <title type="html"><![CDATA[有时我在黑暗中醒来]]></title>
+            <link href="https://writing.theconfused.me/sometimes-i-wake-up-in-the-dark/?utm_source=atom_feed" rel="alternate" type="text/html" />
+            
+            
+                <id>https://writing.theconfused.me/sometimes-i-wake-up-in-the-dark/</id>
+            
+            
+            <published>2026-12-05T00:00:00+00:00</published>
+            <updated>2026-12-05T00:00:00+00:00</updated>
+            
+            
+            <content type="html"><![CDATA[<p>有时我在黑暗中醒来<br />
+被打断的梦境滚落一旁，记忆混沌<br />
+没有支点，没有牵线<br />
+灵魂漂浮着，遨游<br />
+在不知名的时空<br />
+宇宙是一团凌乱的灰</p>
+
+<p>记忆将慢慢地、如薄刀一般<br />
+轻慢地回归<br />
+杀死物理学家的猫，挑开<br />
+线头松散的结<br />
+轰地一声——<br />
+慌张的神仙正好赶在天亮之前<br />
+把宇宙坍塌成了<br />
+寻常模样</p>
+]]></content>
+            
+                 
+                    
+                         
+                        
+                            
+                             
+                                <category scheme="https://writing.theconfused.me/category/poetry" term="poetry" label="poetry" />
+                            
+                        
+                    
+                
+            
+        </entry>
     
         
         <entry>
